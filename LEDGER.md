@@ -80,6 +80,47 @@ point of publishing it is the record, not the material.
   is a separate, still-open decision, disclosed here rather than smoothed
   over.
 
+## Entry 4 — Live Clerk credential pulled into a plaintext local file
+
+- **Date:** 2026-12-08 (internal ID INC-2026-12-08-CLERK-PULL)
+- **Severity:** High
+- **Surface:** Local working environment (a plaintext `.env.local` file),
+  sourced from the project's hosting environment
+- **Impact:** During an authorized work session, a script pulled a live
+  Clerk secret key (and the corresponding publishable key) from the
+  project's hosting environment into a plaintext local `.env.local` file.
+  The key values were never printed, displayed, or transmitted anywhere.
+  The script was deleted, and a subsequent check confirmed that no Clerk
+  secret remains in the workspace copy of the file.
+- **Mitigation:** The pull script was deleted and the workspace copy
+  verified clean; the exposure was contained to the local file. Key
+  rotation, however, was not performed.
+- **Re-probe result:** Workspace check confirmed the Clerk secret is
+  absent from the local `.env.local`.
+- **Status:** **Open** — contained, but key rotation remains pending as
+  of 2026-12-31 (operator's decision). This entry stays open until
+  rotation is performed and verified.
+
+## Entry 5 — An omission in this ledger, corrected the day it was found
+
+- **Date:** 2026-12-31
+- **Severity:** Moderate — no exposure occurred; the failure was in the
+  completeness of this public record itself
+- **Surface:** This ledger
+- **Impact:** A pre-submission audit on 2026-12-31 found that Entry 4's
+  incident — the 2026-12-08 Clerk credential pull — was missing from this
+  ledger, while related December incidents (Entries 1–3) were disclosed.
+  A ledger that discloses some incidents and silently omits another is a
+  curated record, and a curated record is worth less than the failures it
+  lists.
+- **Mitigation:** The omission was corrected by amendment the same day it
+  was found — Entry 4 above — before the Catalyst Fund submission, on the
+  operator's explicit instruction.
+- **Re-probe result:** This entry is the re-probe: it logs the omission
+  itself, so the record shows both the gap and its repair.
+- **Status:** **Closed** — corrected 2026-12-31 by the addition of Entry 4
+  and this entry.
+
 ---
 
 *Ledger seeded 2026-12-31 from the December 2026 record. New entries are

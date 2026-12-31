@@ -15,7 +15,7 @@ only. Originals were never edited.
 |---|---|---:|---|---|
 | `LICENSE` | Apache License 2.0 canonical text; appendix copyright line filled in | 11,350 | `b9dd9ed6a74ae6b6bc8ec496f65310838c798cda8dc4c8c475b011613e05bc57` | PASS |
 | `README.md` | New — written for this package | 4,112 | `c73597ae7c93d0d7fdca3f90dfbc0ff24865d4639a76936cc155779bc4af0855` | PASS |
-| `LEDGER.md` | New — built from the December 2026 record (see entries) | 4,667 | `fcda2f91056557bcfb24d48e4ba83af48fd7f70fe08562cf25e31a4ea3ad504d` | PASS |
+| `LEDGER.md` | New — built from the December 2026 record (see entries) | 6,861 | `f89b9d2d257d818b2129520b157ded262bc32137b0a9e7fd6c0e3d212a70f0f8` | PASS |
 | `receipt/schema.json` | `~/workspace/sovereign-dominion/peregrine-receipt/schema.json` | 3,552 | `aaa2bad130a54559194eb6282ad7d0dd0d2fd527bda76e65953914df19b3a37f` | PASS |
 | `receipt/validate_receipt.py` | `~/workspace/sovereign-dominion/peregrine-receipt/validate_receipt.py` | 3,442 | `c5ad60357816d193e1078e477d2099d06e85d21e5f74b916879fc66bd668328f` | PASS |
 | `receipt/RUNBOOK.md` | `~/workspace/sovereign-dominion/peregrine-receipt/RUNBOOK.md` | 4,145 | `2912e06fa90013b53971c4bf7db033328f52ee181ff5a0bf8335c37d1e5d6a62` | PASS |
@@ -27,7 +27,9 @@ only. Originals were never edited.
 | `MANIFEST.md` | This file | — | — (self) | PASS |
 
 **Totals:** 12 files in the package (11 hashed above + this manifest);
-147,198 bytes of content before this manifest was added.
+149,392 bytes of content before this manifest was added. (LEDGER.md grew
+after the original assembly: Entries 4 and 5 were appended 2026-12-31 —
+see the ledger itself for what they record.)
 
 ## Redactions applied to staged copies (originals untouched)
 
